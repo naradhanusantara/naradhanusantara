@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Wira 👋
 
-<!--
-**naradhanusantara/naradhanusantara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my profile! I am a student and technology enthusiast passionate about cybersecurity, automation, and hardware tinkering.
 
-Here are some ideas to get you started:
+## 🌐 My Digital Space
+I run a personal portfolio and blog inside a customized terminal environment. Check it out here:
+👉 **[Wira's Terminal | Blog](https://wira-blog.pegasus-saiya50.workers.dev/)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack & Interests
+* **Languages:** Python, Bash, Markdown (Learning Russian 🇷🇺)
+* **OS & Tools:** Linux (Parrot Security, Mint), Windows, Nmap, Metasploit, Git
+* **Hardware:** Arduino Mega 2560 & IoT Sensors
+* **Hobbies:** Cybersecurity (Pentesting), Linux Ricing, Landscape Photography, and War Thunder.
+
+## 📊 Terminal Stats
+```bash
+wira@github:~$ neofetch
+OS: Linux / Windows 11
+Shell: zsh
+Focus: Penetration Testing / Red Teaming
+Status: Code itching hands, constantly building.
