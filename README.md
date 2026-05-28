@@ -8,7 +8,7 @@ I run a personal portfolio and blog inside a customized terminal environment. Ch
 
 ## 💻 Tech Stack & Interests
 * **Languages:** Python, Bash, Markdown (Learning Russian 🇷🇺)
-* **OS & Tools:** Linux (Parrot Security, Mint), Windows, Nmap, Metasploit, Git
+* **OS & Tools:** Linux (KALI), Windows, Nmap, Metasploit, Git
 * **Hardware:** Arduino Mega 2560 & IoT Sensors
 * **Hobbies:** Cybersecurity (Pentesting), Linux Ricing, Landscape Photography, and playing world of warship :> 
 
